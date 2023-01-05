@@ -3,4 +3,3 @@ I am a Computer Science Major and Bioinformatics Specialist student in my final 
 My email address is yasamin.nourijelyani@mail.utoronto.ca <br>
 You can also contact me by clicking this link <a href = "mailto: yasamin.nourijelyani@mail.utoronto.ca">Send Email</a>
 
-Here is a helpful link <a href="https://www.w3schools.com/html/html_links.asp">url</a>
