@@ -5,3 +5,5 @@ You can also contact me by clicking this link: <a href = "mailto: yasamin.nourij
 
 [[Category:BCB420_2023]]
 
+{{CC-BY}}
+This copyrighted material is licensed under a Creative Commons Attribution 4.0 International License. Follow the link to learn more.
