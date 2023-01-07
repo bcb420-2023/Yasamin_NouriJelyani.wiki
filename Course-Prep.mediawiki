@@ -29,6 +29,8 @@ Feel free to look at my User Page for code examples: clicking on the edit link w
 Create a subpage to your User Page; call it “Journal”. Note: the link MUST be in your “User space”. If you don’t add the prefix User:yourname/… before your page name, the new page will end up in the main “namespace”. I’ll then have to delete it. That’s not good. Make sure you know what you are doing, for example by looking at the code on my User Page, asking someone who knows, or asking on the mailing list.
 Put some placeholder text on your journal page, you will fill it in when you work through the Journal unit.
 Similarly, create an “insights!” page on a subpage to your User Page and add some placeholder text. That will be expanded when you work through the insights! unit.
+* creating external links
+
 === Syntax ===
 
 * To add a table of contents, put the edit mode on MediaWiki 
