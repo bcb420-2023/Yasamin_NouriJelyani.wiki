@@ -17,5 +17,6 @@ Course Journal:
 * Make each entry its own page in the wiki.
 * Give the page a meaningful name
 * On the main page of your wiki put links to all your journal pages.
+* Put information in your journal while you are working on the task. Open your journal every time you are working on an assignment.
 
 * put notes and results from homework assignments in journal
