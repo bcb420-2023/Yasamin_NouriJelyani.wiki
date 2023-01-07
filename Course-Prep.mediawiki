@@ -1,7 +1,7 @@
 __TOC__
 
 = Basic course prep =
-
+* Do the tasks
 == Wiki Editing ==
 == Journal ==
 == Insights ==
