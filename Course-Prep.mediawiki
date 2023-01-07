@@ -5,9 +5,15 @@ __TOC__
 == Wiki Editing ==
 <b>Questions:</b>
 * Where is the discussion on wiki pages?
+
 : Three tildes gives your user name - ~~~
 : Four tildes: user name plus date/time - ~~~~	
 : Five tildes: date/time alone - ~~~~~	
+
+Put text in a typewriter font (with <tt>Hello World!</tt>). The same font is generally used for computer code (with <code>Hello World!</code>).
+
+Strike out (with <string>Hello World</string>) or underline text(<u> Hello World), or write it in small caps(with <span style=“font-variant:small-caps”> Hello World!
+
 
 <b>Notes:</b>
 * To add a table of contents, put the edit mode on MediaWiki 
@@ -27,6 +33,7 @@ __TOC__
 : definition	
 
 &gt; &lt; &amp; &deg; &Aring; &Auml; &uuml; &rarr;
+
 == Journal ==
 == Insights ==
 == Plagiarism ==
