@@ -1,3 +1,7 @@
+__TOC__
+
+
+= Header =
 A place to put all my journal entries.
 
 Main purpose : to develop good habits.
