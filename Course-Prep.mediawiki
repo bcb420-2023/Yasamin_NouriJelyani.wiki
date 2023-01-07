@@ -2,13 +2,37 @@ __TOC__
 
 = Basic course prep =
 
-blah
-
+== Wiki Editing ==
+== Journal ==
+== Insights ==
+== Plagiarism ==
+== Data Backups ==
+== Netiquette ==
+== Technical Questions ==
+== Bioinformatics Information Sources ==
 
 = R basics =
 
-Blah
+== Installing R==
+== Setting Up R==
+== R Console, Notebook, and Scripts==
+== R help ==
+== Basic Syntax ==
+== Scalars and Vectors ==
+== Data Frames ==
+== Lists ==
+== Sub-setting and Filtering Objects==
+== Control Structures in R ==
+== functions ==
+== plots==
+== coding style ==
+== intro to R ==
+
+
 
 = Bioinformatics basics =
 
-Blah
+== Abstractions ==
+== Data Storage ==
+== Databases ==
+== NCBI data services ==
