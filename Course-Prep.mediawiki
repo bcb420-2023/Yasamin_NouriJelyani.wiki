@@ -1,0 +1,14 @@
+__TOC__
+
+= Basic course prep =
+
+blah
+
+
+= R basics =
+
+Blah
+
+= Bioinformatics basics =
+
+Blah
