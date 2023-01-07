@@ -20,8 +20,7 @@ What is the benefit and how to add categories? [[Category:BCH441_2013]] or [[Cat
 
 what is purpose of [[User:/Journal]]
 
-{{CC-BY}}
-
+How to add copyright? And how to add footnotes
 === Syntax ===
 
 * To add a table of contents, put the edit mode on MediaWiki 
@@ -104,3 +103,4 @@ Category: - an index of pages that have been given a common tag. to access pages
 == Data Storage ==
 == Databases ==
 == NCBI data services ==
+
