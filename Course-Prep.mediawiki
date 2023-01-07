@@ -17,6 +17,9 @@ __TOC__
 * '''bold''' is 3 '
 * '''''Bold and italics''''' is 5 '
 * create break in line with empty line or br tags 
+* putting a blank space at the beginning of the line does this:
+ Hello World!
+
 == Journal ==
 == Insights ==
 == Plagiarism ==
