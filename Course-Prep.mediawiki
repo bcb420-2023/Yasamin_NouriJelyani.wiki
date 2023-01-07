@@ -5,7 +5,9 @@ __TOC__
 == Wiki Editing ==
 <b>Questions:</b>
 * Where is the discussion on wiki pages?
-
+: Three tildes gives your user name - ~~~
+: Four tildes: user name plus date/time - ~~~~	
+: Five tildes: date/time alone - ~~~~~	
 
 <b>Notes:</b>
 * To add a table of contents, put the edit mode on MediaWiki 
@@ -19,7 +21,12 @@ __TOC__
 * create break in line with empty line or br tags 
 * putting a blank space at the beginning of the line does this:
  Hello World!
+* bulleted list
+# numbered list	
+; term
+: definition	
 
+&gt; &lt; &amp; &deg; &Aring; &Auml; &uuml; &rarr;
 == Journal ==
 == Insights ==
 == Plagiarism ==
