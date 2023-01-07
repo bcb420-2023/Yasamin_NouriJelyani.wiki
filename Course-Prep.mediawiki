@@ -87,6 +87,8 @@ Category: - an index of pages that have been given a common tag. to access pages
 
 * Format a link to a section of your Wiki-page: look at the link under the Table of Contents at the top. But you can also place “anchors” for linking anywhere on an HTML page: just use the following syntax. <span id=“{some-label}”><\span> for the anchor, and append #{some-label} to the page URL.
 
+* markup code using the GeSHi extension which provides syntax highlighting
+
 === Notes ===
 * Number the headers and sub-headers for easy access 
 * give objective In one brief sentence, restate what your activity is supposed to achieve.
