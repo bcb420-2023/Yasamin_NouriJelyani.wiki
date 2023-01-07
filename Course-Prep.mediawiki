@@ -3,6 +3,12 @@ __TOC__
 = Basic course prep =
 * Do the tasks
 == Wiki Editing ==
+<b>Questions:</b>
+* Where is the discussion on wiki pages?
+
+
+<b>Notes:</b>
+* To add a table of contents, put the edit mode on MediaWiki 
 == Journal ==
 == Insights ==
 == Plagiarism ==
