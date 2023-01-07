@@ -1,12 +1,13 @@
 __TOC__
 
-
-= Header =
+= 1 Introduction=
 A place to put all my journal entries.
 
+== 1.1 Purpose ==
 Main purpose : to develop good habits.
 
-Things to remember:
+
+== 1.2 Things to remember: ==
 
  write up all the details of a given project:
  * data transformations
@@ -15,7 +16,7 @@ Things to remember:
  * Errors that you encountered and how you fixed them
  * Errors that you encountered and how you fixed them: Because they will come up again. 
 
-Course Journal:
+= 2 Course Journal:=
 
 * Put journal in the wiki of course repo.
 * Make each entry its own page in the wiki.
