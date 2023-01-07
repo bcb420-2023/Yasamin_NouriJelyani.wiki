@@ -1,8 +1,8 @@
 __TOC__
 
-= Basic course prep =
+= 1 Basic course prep =
 * Do the tasks
-== Wiki Editing ==
+== 1.1 Wiki Editing ==
 ===<b>Questions:</b>===
 * Where is the discussion on wiki pages?
 
@@ -31,7 +31,7 @@ Put some placeholder text on your journal page, you will fill it in when you wor
 Similarly, create an “insights!” page on a subpage to your User Page and add some placeholder text. That will be expanded when you work through the insights! unit.
 * creating external links
 
-=== Syntax ===
+=== 1.1.1 Syntax ===
 
 * To add a table of contents, put the edit mode on MediaWiki 
 * <a href = "https://meta.wikimedia.org/wiki/Help:Displaying_a_formula">Math Formulas</a>
@@ -57,10 +57,10 @@ underline text(<u> Hello World</u>)
 
 * Here’s a link to a page named [[Hi world]]. Links to a new page in a wiki which will be accessed with this link.
 
-=== Magic words ===
+=== 1.1.2 Magic words ===
 * For table of content or no table of contents 
 
-=== Namespaces ===
+=== 1.1.3 Namespaces ===
 * Wiki maintains some pages in collection called “namespaces”. 
 * behavior of the software can be customized for different namespaces
 * you may be allowed to edit in the main- and the user- namespace, but not in the MediaWiki: namespace
@@ -73,46 +73,46 @@ Template: - pages with reusable text.
 Special: - pages that implement special functionality (like login, user lists, or lists of recently changed pages);
 Category: - an index of pages that have been given a common tag. to access pages that are related
 
-=== Reverting changes ===
+=== 1.1.4 Reverting changes ===
 # go to edit
 # Revision History
 # click on the version you want
 # show the diff
 # revert the changes
 
-== Journal ==
+==  1.2 Journal ==
 ===<b>Questions:</b>===
 * How to create a journal page on the User Space on the Student Wiki?
-== Insights ==
-== Plagiarism ==
-== Data Backups ==
-== Netiquette ==
-== Technical Questions ==
-== Bioinformatics Information Sources ==
+== 1.3 Insights ==
+== 1.4 Plagiarism ==
+== 1.5 Data Backups ==
+== 1.6 Netiquette ==
+== 1.7 Technical Questions ==
+== 1.8 Bioinformatics Information Sources ==
 
-= R basics =
+= 3 R basics =
 
-== Installing R==
-== Setting Up R==
-== R Console, Notebook, and Scripts==
-== R help ==
-== Basic Syntax ==
-== Scalars and Vectors ==
-== Data Frames ==
-== Lists ==
-== Sub-setting and Filtering Objects==
-== Control Structures in R ==
-== functions ==
-== plots==
-== coding style ==
-== intro to R ==
+== 3.1 Installing R==
+== 3.2 Setting Up R==
+== 3.3 R Console, Notebook, and Scripts==
+== 3.4 R help ==
+== 3.5 Basic Syntax ==
+== 3.6 Scalars and Vectors ==
+== 3.7 Data Frames ==
+== 3.8 Lists ==
+== 3.9 Sub-setting and Filtering Objects==
+== 3.10 Control Structures in R ==
+== 3.11 functions ==
+== 3.12 plots==
+== 3.13 coding style ==
+== 3.14 intro to R ==
 
 
 
-= Bioinformatics basics =
+= 4 Bioinformatics basics =
 
-== Abstractions ==
-== Data Storage ==
-== Databases ==
-== NCBI data services ==
+== 4.1 Abstractions ==
+== 4.2 Data Storage ==
+== 4.3 Databases ==
+== 4.4 NCBI data services ==
 
