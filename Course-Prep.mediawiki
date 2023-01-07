@@ -62,9 +62,10 @@ Category: - an index of pages that have been given a common tag. to access pages
 
 === Reverting changes ===
 # go to edit
-# History
+# Revision History
 # click on the version you want
 # revert the changes
+
 == Journal ==
 == Insights ==
 == Plagiarism ==
