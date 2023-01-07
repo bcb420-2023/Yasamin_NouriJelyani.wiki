@@ -3,7 +3,7 @@ __TOC__
 = Basic course prep =
 * Do the tasks
 == Wiki Editing ==
-<b>Questions:</b>
+===<b>Questions:</b>===
 * Where is the discussion on wiki pages?
 
 : Three tildes gives your user name - ~~~
@@ -14,8 +14,12 @@ Put text in a typewriter font (with <tt>Hello World!</tt>). The same font is gen
 
 Strike out (with <string>Hello World</string>) or write it in small caps(with <span style=“font-variant:small-caps”> Hello World!
 
+Or you can generate a footnote-like link: ^[example footnote]
 
-<b>Notes:</b>
+How to add categories? [[Category:BCH441_2013]] or [[Category:BCB410_2013]]
+
+=== Syntax ===
+
 * To add a table of contents, put the edit mode on MediaWiki 
 * <a href = "https://meta.wikimedia.org/wiki/Help:Displaying_a_formula">Math Formulas</a>
 * <a href = "https://www.mediawiki.org/wiki/Help:HTML_in_wikitext">Wiki Help</a>
@@ -37,6 +41,24 @@ Strike out (with <string>Hello World</string>) or write it in small caps(with <s
 
 x<sup>2</sup>, x<sub>2</sub>
 underline text(<u> Hello World</u>)
+
+* Here’s a link to a page named [[Hi world]]. Links to a new page in a wiki which will be accessed with this link.
+
+=== Magic words ===
+* For table of content or no table of contents 
+
+=== Namespaces ===
+* Wiki maintains some pages in collection called “namespaces”. 
+* behavior of the software can be customized for different namespaces
+* you may be allowed to edit in the main- and the user- namespace, but not in the MediaWiki: namespace
+* Page names without a prefix live in the main space. Some commonly used prefixes are:
+
+User: - personal pages for user on the Wiki;
+Talk: - discussion pages for comments “Discussion” tab;
+Help: - this page for example;
+Template: - pages with reusable text.
+Special: - pages that implement special functionality (like login, user lists, or lists of recently changed pages);
+Category: - an index of pages that have been given a common tag. to access pages that are related
 
 == Journal ==
 == Insights ==
