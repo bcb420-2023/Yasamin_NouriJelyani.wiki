@@ -85,6 +85,8 @@ Category: - an index of pages that have been given a common tag. to access pages
 * How to create a journal page on the User Space on the Student Wiki?
 *  Technology to expand and collapse paragraphs that we demonstrated in the Wiki editing unit
 
+* Format a link to a section of your Wiki-page: look at the link under the Table of Contents at the top. But you can also place “anchors” for linking anywhere on an HTML page: just use the following syntax. <span id=“{some-label}”><\span> for the anchor, and append #{some-label} to the page URL.
+
 === Notes ===
 * Number the headers and sub-headers for easy access 
 * give objective In one brief sentence, restate what your activity is supposed to achieve.
@@ -93,9 +95,53 @@ Category: - an index of pages that have been given a common tag. to access pages
 === 1.2.1 What to Document ===
 * Document the procedure and results - someone can reproduce what you have done.
 * Static data: There is no need to copy a GenBank record into your documentation, it is sufficient to note the link to the relevant page on the external database server.
-* Variable data: For example the results of a BLAST search depend on the sequences in the database You want to record such data, to be able to reproduce
-Should not paste the entire set of results of a BLAST search into your document, but only those matches that were important for your conclusions. 
+* Variable data: For example the results of a BLAST search depend on the sequences in the database You want to record such data, to be able to reproduce * Should not paste the entire set of results of a BLAST search into your document, but only those matches that were important for your conclusions. 
 * Analysis results - The results of sequence analyses, alignments etc. 
+
+=== 1.2.2 Conclusion ===
+
+* conclude something from the results.
+
+* Are two sequences likely homologues, or not? Does your protein contain a signal-sequence or does it not? Is a binding site conserved, or not? 
+* You are the one who interprets these numbers in their biological context.
+* The analysis provides the data. In conclusion provide the interpretation of what the data means in the context of your objective. 
+* Were you expecting a signal-sequence but there isn’t one? What could that mean? 
+* Sometimes your task will explicitly include to elaborate on an analysis and conclusion. But this does not mean that when analysis is not explicitly mentioned, you can skip the interpretation. In general you can never expect full marks if analysis and conclusions are missing.
+
+=== 1.2.3 Outlook for the next tasks ===
+* What’s the next step? 
+* Include a link to the logically next entry - this way you can quickly hop through consecutive entries for a theme.
+
+=== 1.2.4 Cross references ===
+
+* Cross-references to other information
+
+* Format a link to a section of your Wiki-page: look at the link under the Table of Contents at the top. But you can also place “anchors” for linking anywhere on an HTML page: just use the following syntax. <span id=“{some-label}”><\span> for the anchor, and append #{some-label} to the page URL.
+
+===1.2.5 Media ===
+
+* don’t upload copyrighted images
+* Save images in a compressed file format on your own computer. Then use the Image Upload link in the left-hand menu to upload images.
+* The Wiki will only accept .jpeg, .png, .gif, or .svg images.
+* JPEG has excellent application support and is the most versatile general purpose image file format currently in use
+* .tiff (or .tif) is preferred to archive master copies of images in a lossless fashion, use LZW compression for TIFF files if your system/application supports it;
+*  The .png format is an open source alternative for lossless, compressed images.
+* Stereo images should have equivalent points displayed approximately 6cm apart. 
+* pixels (width x height).
+* My notebook screen has a native display resolution of 1440 x 900 pixels/23.5 x 21 cm. Therefore a 6cm separation on my notebook corresponds to approximately 260 pixels. However on my desktop monitor, 260 pixels is 6.7 cm across. And on a high-resolution iPad display, at 227 ppi (pixels per inch), 260 pixels are just 2.9 cm across. If your assigment or learning unit ask you to prepare stero images: adjust your images so they are approximately at the right separation and are approximately 500 to 600 pixels wide. Also, scale your molecules so they fill the available window and - if you have depth cueing enabled - move them close to the front clipping plane so the molecule is not just a dim blob, lost in murky shadows.
+
+Considerations for print (manuscripts etc.) are slightly different: for print output you can specify the output resolution in dpi (dots per inch). A typical print resolution is about 300 dpi: 6 cm separation at 300dpi is about 700 pixels. Print images should therefore be about three times as large in width and height as screen images.
+
+* images of molecules, always create stereo views.
+* Emphasize residues that you are writing about with a contrasting colouring scheme.
+*  Add labels, where residue identities are not otherwise obvious. 
+* Turn off side-chains for residues that are not important. 
+
+
+=== 1.2.6 Code ===
+*  markup code using the GeSHi extension which provides syntax highlighting
+* useful to read the code. 
+* place the code-block into opening- and closing “source” tags, and tell GeSHi which language it should assume. 
 
 == 1.3 Insights ==
 == 1.4 Plagiarism ==
