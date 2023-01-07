@@ -12,12 +12,13 @@ __TOC__
 
 Put text in a typewriter font (with <tt>Hello World!</tt>). The same font is generally used for computer code (with <code>Hello World!</code>).
 
-Strike out (with <string>Hello World</string>) or underline text(<u> Hello World), or write it in small caps(with <span style=“font-variant:small-caps”> Hello World!
+Strike out (with <string>Hello World</string>) or write it in small caps(with <span style=“font-variant:small-caps”> Hello World!
 
 
 <b>Notes:</b>
 * To add a table of contents, put the edit mode on MediaWiki 
-* <a href = "https://meta.wikimedia.org/wiki/Help:Displaying_a_formula">Math Formulas</a>
+<a href = "https://meta.wikimedia.org/wiki/Help:Displaying_a_formula">Math Formulas</a>
+<a href = "https://www.mediawiki.org/wiki/Help:HTML_in_wikitext">Wiki Help</a>
 * you can watch wikis to track their change
 * can use HTML and CSS tags
 
@@ -33,6 +34,9 @@ Strike out (with <string>Hello World</string>) or underline text(<u> Hello World
 : definition	
 
 &gt; &lt; &amp; &deg; &Aring; &Auml; &uuml; &rarr;
+
+x<sup>2</sup>, x<sub>2</sub>
+underline text(<u> Hello World</u>)
 
 == Journal ==
 == Insights ==
