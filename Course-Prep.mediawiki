@@ -18,6 +18,7 @@ Or you can generate a footnote-like link: ^[example footnote]
 
 What is the benefit and how to add categories? [[Category:BCH441_2013]] or [[Category:BCB410_2013]]
 
+what is purpose of [[User:/Journal]]
 === Syntax ===
 
 * To add a table of contents, put the edit mode on MediaWiki 
