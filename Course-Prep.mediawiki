@@ -64,6 +64,7 @@ Category: - an index of pages that have been given a common tag. to access pages
 # go to edit
 # Revision History
 # click on the version you want
+# show the diff
 # revert the changes
 
 == Journal ==
