@@ -81,6 +81,8 @@ Category: - an index of pages that have been given a common tag. to access pages
 # revert the changes
 
 == Journal ==
+===<b>Questions:</b>===
+* How to create a journal page on the User Space on the Student Wiki?
 == Insights ==
 == Plagiarism ==
 == Data Backups ==
