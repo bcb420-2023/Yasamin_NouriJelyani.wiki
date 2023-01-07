@@ -1,0 +1,18 @@
+<b>Issues:</b> 
+* Cannot find the rstudio directory, so the -v tag from the instructions does not work
+
+<b>Instructions:</b>
+<ol>
+  <li>Open Powershell</li>
+  <li>put in command:</li>
+ <i>> docker images</i> <br>
+to get the images that are I have, and copy the risserlin/bcb420-base-image
+  <li>Then run the command</li>
+<i>> docker run -e PASSWORD=changeit -p 8787:8787 risserlin/bcb420-base-image</i> <br>
+ <li>Then go to browser and type in search bar:</li>
+localhost:8787 <br>
+<li>username:rstudio <br> pass:changeit</li>
+
+
+</ol> 
+
