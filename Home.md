@@ -5,6 +5,6 @@ You can also contact me by clicking this link: <a href = "mailto: yasamin.nourij
 
 <b>Journal Pages:</b>
 * <a href = "https://github.com/bcb420-2023/Yasamin_NouriJelyani/wiki/Journal-Introduction">Journal Introduction</a>: A description of what should go into my journal.
-* <a href = "https://github.com/bcb420-2023/Yasamin_NouriJelyani/wiki/Journal-Template">Journal Template </a>
+* <a href = "https://github.com/bcb420-2023/Yasamin_NouriJelyani/wiki/Journal-Template">Journal Template </a>: a template for journals 
 * <a href = "https://github.com/bcb420-2023/Yasamin_NouriJelyani/wiki/Course-Prep">Course-Prep</a>: Tracking the Studying of prep material
 * <a href = "https://github.com/bcb420-2023/Yasamin_NouriJelyani/wiki/Docker-Setup">Docker-Setup</a>: The Setup and running of docker image
