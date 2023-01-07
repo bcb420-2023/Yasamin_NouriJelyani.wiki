@@ -16,7 +16,7 @@ Strike out (with <string>Hello World</string>) or write it in small caps(with <s
 
 Or you can generate a footnote-like link: ^[example footnote]
 
-How to add categories? [[Category:BCH441_2013]] or [[Category:BCB410_2013]]
+What is the benefit and how to add categories? [[Category:BCH441_2013]] or [[Category:BCB410_2013]]
 
 === Syntax ===
 
