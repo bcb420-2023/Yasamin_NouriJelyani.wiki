@@ -21,6 +21,14 @@ What is the benefit and how to add categories? [[Category:BCH441_2013]] or [[Cat
 what is purpose of [[User:/Journal]]
 
 How to add copyright? And how to add footnotes
+
+Tasks:
+Add a category tag to your User page for the course you are taking. All pages with this tag are accessible via the link in the sidebar. What should the category tag say? Good question … go and find out.
+Add a copyright template to the bottom of your user page by putting a tag on its bottom.
+Feel free to look at my User Page for code examples: clicking on the edit link will show you the source text. How do you find my User Page? Good question …
+Create a subpage to your User Page; call it “Journal”. Note: the link MUST be in your “User space”. If you don’t add the prefix User:yourname/… before your page name, the new page will end up in the main “namespace”. I’ll then have to delete it. That’s not good. Make sure you know what you are doing, for example by looking at the code on my User Page, asking someone who knows, or asking on the mailing list.
+Put some placeholder text on your journal page, you will fill it in when you work through the Journal unit.
+Similarly, create an “insights!” page on a subpage to your User Page and add some placeholder text. That will be expanded when you work through the insights! unit.
 === Syntax ===
 
 * To add a table of contents, put the edit mode on MediaWiki 
