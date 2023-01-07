@@ -16,6 +16,7 @@ __TOC__
 * ''Italics'' is 2 '
 * '''bold''' is 3 '
 * '''''Bold and italics''''' is 5 '
+* create break in line with empty line or br tags &<br>
 == Journal ==
 == Insights ==
 == Plagiarism ==
