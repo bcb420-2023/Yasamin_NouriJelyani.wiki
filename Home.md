@@ -4,7 +4,7 @@ My email address is yasamin.nourijelyani@mail.utoronto.ca <br>
 You can also contact me by clicking this link: <a href = "mailto: yasamin.nourijelyani@mail.utoronto.ca">Send Email</a>
 
 <b>Journal Pages:</b>
-* <a href = "https://github.com/bcb420-2023/ExampleStudent/wiki/Example-Student-Wiki-Page">Journal Introduction</a>
+* <a href = "https://github.com/bcb420-2023/Yasamin_NouriJelyani/wiki/Journal-Introduction">Journal Introduction</a>
 
 [[Category:BCB420_2023]]
 
