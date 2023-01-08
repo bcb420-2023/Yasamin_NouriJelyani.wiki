@@ -66,5 +66,5 @@ Procter, M. (n.d.) Effective admissions letters. Retrieved July 11, 2012 from ht
 
 Procter, M. (n.d.) Effective admissions letters. Retrieved July 11, 2012 from http://www.writing.utoronto.ca/advice/specific-types-of-writing/admission-letters.
 
-
+<b>Link to IEE citation</b>
 <a href = "https://ieeeauthorcenter.ieee.org/wp-content/uploads/[IEEE-Reference-Guide.pdf](https://ieeeauthorcenter.ieee.org/wp-content/uploads/IEEE-Reference-Guide.pdf)">Citation Guide</a>
