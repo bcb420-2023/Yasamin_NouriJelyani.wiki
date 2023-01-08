@@ -68,3 +68,7 @@ Procter, M. (n.d.) Effective admissions letters. Retrieved July 11, 2012 from ht
 
 <b>Link to IEE citation</b>
 <a href = "https://ieeeauthorcenter.ieee.org/wp-content/uploads/[IEEE-Reference-Guide.pdf](https://ieeeauthorcenter.ieee.org/wp-content/uploads/IEEE-Reference-Guide.pdf)">Citation Guide</a>
+
+<b>Work Cited</b>:
+
+Steipe, B. Modified: Isserlin, R. (2020-01-02) BCB420 - Computational System Biology: Chaper 5, Plagarism. Retrieved 2023-01-08 from https://bcb420-2023.github.io/General_course_prep/plagiarism.html.
