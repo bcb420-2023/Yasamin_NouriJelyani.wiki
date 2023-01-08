@@ -172,6 +172,10 @@ Rubric: [http://steipe.biochemistry.utoronto.ca/abc/index.php/ABC-Rubrics#Insigh
 * formatting counts for evaluation 
 
 == 1.4 Plagiarism ==
+=== Questions ===
+
+=== 1.4.1 Notes ===
+
 == 1.5 Data Backups ==
 == 1.6 Netiquette ==
 == 1.7 Technical Questions ==
