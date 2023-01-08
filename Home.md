@@ -9,3 +9,4 @@ You can also contact me by clicking this link: <a href = "mailto: yasamin.nourij
 * <a href = "https://github.com/bcb420-2023/Yasamin_NouriJelyani/wiki/Journal-Template">Journal Template </a>: a template for journals: The page does not work 
 * <a href = "https://github.com/bcb420-2023/Yasamin_NouriJelyani/wiki/Course-Prep">Course-Prep</a>: Tracking the Studying of prep material
 * <a href = "https://github.com/bcb420-2023/Yasamin_NouriJelyani/wiki/Docker-Setup">Docker-Setup</a>: The Setup and running of docker image
+* <a href = "https://github.com/bcb420-2023/Yasamin_NouriJelyani/wiki/Insights!">Insights!</a>: Important thoughts to remember.
