@@ -210,3 +210,5 @@ Rubric: [http://steipe.biochemistry.utoronto.ca/abc/index.php/ABC-Rubrics#Insigh
 == 4.3 Databases ==
 == 4.4 NCBI data services ==
 
+= Work Cited =
+Steipe, B. Modified: Isserlin, R. (2020-01-02) BCB420 - Computational System Biology. Retrieved 2023-01-08 from https://bcb420-2023.github.io/General_course_prep/plagiarism.html.
