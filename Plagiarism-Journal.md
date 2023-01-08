@@ -1,5 +1,5 @@
 <div class="time-estimate">
-Time estimated: 45 m; taken XXX h; date started: 2023-01-08; date completed: 2017-MM-DD
+Time estimated: 45 m; taken 40 m; date started: 2023-01-08; date completed: 2023-01-08
 </div>
 
 
