@@ -146,6 +146,11 @@ Considerations for print (manuscripts etc.) are slightly different: for print ou
 * place the code-block into opening- and closing “source” tags, and tell GeSHi which language it should assume. 
 
 == 1.3 Insights ==
+* valuable learning experiences of the course
+* reminder of course experience
+* 5 marks:
+Engaging, memorable, inspiring, with significant benefit to most readers. Highly original insights. Effortlessly deriving principles from actual activities in the greater context. Complete coverage focussing on the most essential aspects. Easy to navigate. Possibly modelling an improvement to the suggested form.
+Rubric: [http://steipe.biochemistry.utoronto.ca/abc/index.php/ABC-Rubrics#Insights Rubric]
 == 1.4 Plagiarism ==
 == 1.5 Data Backups ==
 == 1.6 Netiquette ==
