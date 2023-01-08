@@ -34,8 +34,8 @@ Similarly, create an “insights!” page on a subpage to your User Page and add
 === 1.1.1 Syntax ===
 
 * To add a table of contents, put the edit mode on MediaWiki 
-* <a href = "https://meta.wikimedia.org/wiki/Help:Displaying_a_formula">Math Formulas</a>
-* <a href = "https://www.mediawiki.org/wiki/Help:HTML_in_wikitext">Wiki Help</a>
+* [https://meta.wikimedia.org/wiki/Help:Displaying_a_formula Math Formulas]
+* [https://www.mediawiki.org/wiki/Help:HTML_in_wikitext Wiki Help]
 * you can watch wikis to track their change
 * can use HTML and CSS tags
 
