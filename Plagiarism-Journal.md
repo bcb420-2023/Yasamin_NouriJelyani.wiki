@@ -1,6 +1,8 @@
 <div class="time-estimate">
 Time estimated: 45 m; taken XXX h; date started: 2023-01-08; date completed: 2017-MM-DD
 </div>
+
+
 <b>Notes</b>
 * mindshare to improve overall knowledge of community
 * Avoid repeating thoughts 
