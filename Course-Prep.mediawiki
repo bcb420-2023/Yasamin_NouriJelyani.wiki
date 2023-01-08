@@ -151,8 +151,8 @@ Considerations for print (manuscripts etc.) are slightly different: for print ou
 Make a link to a new insights! page as a subpage of your user page on the Student Wiki.
 Make sure the page is created in the correct namespace, not in the main space of the Wiki.
 Edit the page to give it a meaningful structure.
-Add a category tag [[Category:Insights!]] to the page.
-As with all course-material, add a {{CC-BY}} tag to the bottom of the page to include a Creative Commons license.
+Add a category tag to the page.
+As with all course-material, add a tag to the bottom of the page to include a Creative Commons license.
 
 === 1.3.1 Structure ===
 * valuable learning experiences of the course
