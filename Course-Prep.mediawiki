@@ -1,6 +1,5 @@
 __TOC__
 
-
 = 1 Basic course prep =
 * Do the tasks
 == 1.1 Wiki Editing ==
@@ -174,8 +173,11 @@ Rubric: [http://steipe.biochemistry.utoronto.ca/abc/index.php/ABC-Rubrics#Insigh
 
 == 1.4 Plagiarism ==
 === Questions ===
+* How to do the time function in media wiki?
 
 === 1.4.1 Notes ===
+
+
 
 == 1.5 Data Backups ==
 == 1.6 Netiquette ==
