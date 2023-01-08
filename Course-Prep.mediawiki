@@ -184,23 +184,6 @@ Rubric: [http://steipe.biochemistry.utoronto.ca/abc/index.php/ABC-Rubrics#Insigh
 == 1.7 Technical Questions ==
 == 1.8 Bioinformatics Information Sources ==
 
-= 3 R basics =
-
-== 3.1 Installing R==
-== 3.2 Setting Up R==
-== 3.3 R Console, Notebook, and Scripts==
-== 3.4 R help ==
-== 3.5 Basic Syntax ==
-== 3.6 Scalars and Vectors ==
-== 3.7 Data Frames ==
-== 3.8 Lists ==
-== 3.9 Sub-setting and Filtering Objects==
-== 3.10 Control Structures in R ==
-== 3.11 functions ==
-== 3.12 plots==
-== 3.13 coding style ==
-== 3.14 intro to R ==
-
 
 
 = 4 Bioinformatics basics =
