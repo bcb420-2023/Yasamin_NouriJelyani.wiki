@@ -1,7 +1,7 @@
 <div class="time-estimate">
 Time estimated: 45 m; taken 40 m; date started: 2023-01-08; date completed: 2023-01-08
 </div>
-
+<br>
 
 <b>Notes</b>
 * mindshare to improve overall knowledge of community
