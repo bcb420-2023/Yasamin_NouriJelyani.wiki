@@ -35,3 +35,9 @@ Time estimated: 45 m; taken XXX h; date started: 2023-01-08; date completed: 201
 
 * concoction: Changing you results. Do not ever change code output by hand.
 * The exact code you submit must generate the exact output that is claimed for it. 
+
+<b>Citation methods:</b>
+* a procedure in the methods section of a journal article, as you would cite it in a technical report;
+* a piece of code you found in a StackOverflow article, as you would put it as a comment into computer code;
+* some contents from a classmate’s journal that you incoporate into your own journal.
+* Citing an article 
