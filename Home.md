@@ -10,4 +10,4 @@ You can also contact me by clicking this link: <a href = "mailto: yasamin.nourij
 * <a href = "https://github.com/bcb420-2023/Yasamin_NouriJelyani/wiki/Course-Prep">Course-Prep</a>: Tracking the Studying of prep material
 * <a href = "https://github.com/bcb420-2023/Yasamin_NouriJelyani/wiki/Docker-Setup">Docker-Setup</a>: The Setup and running of docker image
 * <a href = "https://github.com/bcb420-2023/Yasamin_NouriJelyani/wiki/Insights!">Insights!</a>: Important thoughts to remember.
-* <a href = "https://github.com/bcb420-2023/Yasamin_NouriJelyani/wiki/Plagiarism-Journal">Plagiarism-Journal</a>: A journal for notes on plagiarism guidlines
+* <a href = "https://github.com/bcb420-2023/Yasamin_NouriJelyani/wiki/Plagiarism-Journal">Plagiarism-Journal</a>: A journal for notes on plagiarism guidelines
