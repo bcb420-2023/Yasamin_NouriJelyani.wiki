@@ -2,8 +2,16 @@
 Time estimated: 45 m; taken 40 m; date started: 2023-01-08; date completed: 2023-01-08
 
 == 3.1 Installing R==
+* Use R and R studio with docker image or BCB420-base-image (don't use R and R studio on desktop) to contain the workflow in its own environment to allow for reproducibility. Since the OS, packages, etc. can be rebuilt given the instructions
+* Container : an image instance, a running system.
+* Image: blueprint for container. Built from a dockerfile
+* volumes: save anything on docker directory /home/rstudio/projects to the current working directory PWD. Like a pointer from directory ${PWD} to the directory on the container
+-v ${PWD}:/home/rstudio/projects
+* when opening PowerShell, navigate to the path where you want to keep the code (the ${PWD}) -> i.e. C:\users\yasam\bcb420_code  
+* This will save the code from the container to the desktop
 == 3.2 Setting Up R==
 == 3.3 R Console, Notebook, and Scripts==
+* Good Idea to create an R notebook/ Jupiter Notebook for journals/reports
 == 3.4 R help ==
 == 3.5 Basic Syntax ==
 == 3.6 Scalars and Vectors ==
