@@ -7,7 +7,7 @@
   <li>put in command:</li>
  <i>> docker images</i> <br>
 to get the images that are I have, and copy the risserlin/bcb420-base-image
-  <li>Then run the command</li>
+  <li>Then, in the working directory of interest, where you want to put the pointer, and save the files run the command</li>
 <i>> docker run -e PASSWORD=changeit  -v ${PWD}:/home/rstudio/projects -p 8787:8787 risserlin/bcb420-base-image</i> <br>
  <li>Then go to browser and type in search bar:</li>
 localhost:8787 <br>
