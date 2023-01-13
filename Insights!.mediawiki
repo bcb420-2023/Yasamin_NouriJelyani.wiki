@@ -1,4 +1,4 @@
-
+__TOC__
 = Plagiarism =
 * If it is not new thoughts of your own, then it has a source and must be cited.
 
