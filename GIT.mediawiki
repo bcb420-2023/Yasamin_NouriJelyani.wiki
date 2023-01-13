@@ -1,5 +1,8 @@
 __TOC__
 
+* git config --global user.name "Yasamin Nouri Jelyani"
+* git config --global user.email "yasamin.nourijelyani@mail.utoronto.ca"
+
 = Making a Git Repo from desktop folder =
 # go to the folder that you want it to be github repo
 # <i>> git init</i>
@@ -19,8 +22,14 @@ __TOC__
 <i>> git merge master</i>
 
 * create new repo on github
-* <i>>git remote add origin {github HTTP}</i> 
+* <i>>git remote add origin {github HTTP}</i> the remote repo is called origin
+* <i>>git checkout master</i> make sure you are on the master branch so you put that on the repo
 * <i>>git push -u origin master</i>
+
+
+* <i>> git pull origin master</i> when a change was made on the repo and you want to pull master branch from origin (github repo)
+
+* <i>> git push origin {branch name}</i> push the new branch onto the remote repo
 = Git and Rstudio =
 * To connect Rstudio to git: in rstudio click file, new project, version control, Git
 * Then go to github repo clone, HTTPS and copy that link and paste to Rstudio space for github repo URl.
