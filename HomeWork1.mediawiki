@@ -1,3 +1,3 @@
 # Created a new directory called Dockerfiles
 # <i>> touch Dockerfile </i> 
-# go to vim and added course image
+# go to VScode and added course image
