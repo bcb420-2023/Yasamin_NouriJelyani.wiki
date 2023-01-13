@@ -1,0 +1,31 @@
+__TOC__
+
+= Making a Git Repo from desktop folder =
+# go to the folder that you want it to be github repo
+# <i>> git init</i>
+# this repo is now a git repo, and you can commit to it
+
+= Adding files and commit =
+# add files to the folder
+# <i>> git add {filename.extension}</i> or <i>> git add .</i>  adds everything
+# <i>> git status</i> to check what I did 
+# <i>> git commit -m "message here"</i>
+# <i>> git status</i>
+
+=checkout new branch=
+# <i>>git checkout -b {branch name}</i>
+* <i>git checkout master</i> to go to master branch
+* if changes are made to master while I work on a branch and want to merge the changes, 
+<i>> git merge master</i>
+
+* create new repo on github
+* <i>>git remote add origin {github HTTP}</i> 
+* <i>>git push -u origin master</i>
+= Git and Rstudio =
+* To connect Rstudio to git: in rstudio click file, new project, version control, Git
+* Then go to github repo clone, HTTPS and copy that link and paste to Rstudio space for github repo URl.
+* don't change the repo name, browse to the location on computer where you want to save the repo
+* create project
+* add more folders to the repo as needed on Rstudio
+* To add R notebook, go to file, new file, R notebook, and save as on the folder you want
+* Make sure to go to docker and check if the R notebook / whatever code you are working with compiles properly (like a different computer for a fresh RStudio session)
