@@ -1,3 +1,4 @@
 # Created a new directory called Dockerfiles
 # <i>> touch Dockerfile </i> 
 # go to VScode and added course image
+# Under Bioconductor packages, I added the DESeq2 and under the CRAN packages I added pheat
