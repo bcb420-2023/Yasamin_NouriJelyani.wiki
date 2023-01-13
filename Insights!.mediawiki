@@ -2,11 +2,4 @@ __TOC__
 = Plagiarism =
 * If it is not new thoughts of your own, then it has a source and must be cited.
 
-= Git =
-* To connect Rstudio to git: in rstudio click file, new project, version control, Git
-* Then go to github repo clone, HTTPS and copy that link and paste to Rstudio space for github repo URl.
-* don't change the repo name, browse to the location on computer where you want to save the repo
-* create project
-* add more folders to the repo as needed on Rstudio
-* To add R notebook, go to file, new file, R notebook, and save as on the folder you want
-* Make sure to go to docker and check if the R notebook / whatever code you are working with compiles properly (like a different computer for a fresh RStudio session)
+
