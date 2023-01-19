@@ -30,4 +30,17 @@ Besides setting the working directory, other items that might go into such a fil
 libraries that you often use
 constants that are not automatically defined
 functions that you would like to preload.
-For more details, use R’s help function:
+
+* Never save the workspace when exiting Rstudio, work with scripts instead because this might cause corrupted files to be generated
+* You can save the variables in your workspace 
+
+For instance:
+ a <- 1
+ls() - gives the list of variables in workspace
+save(a, file = "tmp.RData")
+
+Then, if you rm(a)
+when you then 
+load("tmp.RData")
+ls()
+the variable a returns
