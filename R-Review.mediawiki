@@ -1,6 +1,7 @@
 = 3 R basics =
 Time estimated: 45 m; taken 40 m; date started: 2023-01-08; date completed: 2023-01-08
 
+* After installing the package, and calling the library function, you should always use <package_name>::<function> to use the function from installed packages
 == 3.1 Installing R==
 * Use R and R studio with docker image or BCB420-base-image (don't use R and R studio on desktop) to contain the workflow in its own environment to allow for reproducibility. Since the OS, packages, etc. can be rebuilt given the instructions
 * Container : an image instance, a running system.
