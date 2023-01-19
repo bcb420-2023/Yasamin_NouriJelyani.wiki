@@ -13,6 +13,7 @@ Time estimated: 45 m; taken 40 m; date started: 2023-01-08; date completed: 2023
 == 3.2 Setting Up R==
 == 3.3 R Console, Notebook, and Scripts==
 * Good Idea to create an R notebook/ Jupiter Notebook for journals/reports
+* “C:/Users/Pulcinella/Documents/CBW” < Looking good inside R on a Windows computer (note the quotation marks!).
 == 3.4 R help ==
 == 3.5 Basic Syntax ==
 == 3.6 Scalars and Vectors ==
