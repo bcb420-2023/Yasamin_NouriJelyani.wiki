@@ -25,4 +25,9 @@ Time estimated: 45 m; taken 40 m; date started: 2023-01-08; date completed: 2023
 == 3.12 plots==
 == 3.13 coding style ==
 == 3.14 intro to R ==
-
+* the .Rprofile file in R studio is used to start off in your working directory right away when you start up R, instead of typing the setwd() command. This is easily done in a special R-script that is executed automatically on startup. The name of the script is .Rprofile and R expects to find it in the user’s home directory. You can edit these files.
+Besides setting the working directory, other items that might go into such a file could be
+libraries that you often use
+constants that are not automatically defined
+functions that you would like to preload.
+For more details, use R’s help function:
