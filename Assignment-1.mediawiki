@@ -1,0 +1,8 @@
+First, I downloaded GeometaDB in the Docker, under the projects folder:
+
+    if (!requireNamespace("BiocManager", quietly = TRUE))
+    install.packages("BiocManager")
+
+     if (!requireNamespace("GEOmetadb", quietly = TRUE))
+         BiocManager::install("GEOmetadb")
+     if(!file.exists('GEOmetadb.sqlite')) GEOmetadb::getSQLiteFile()
