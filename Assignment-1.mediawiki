@@ -1,8 +1,28 @@
-First, I downloaded GeometaDB in the Docker, under the projects folder:
+__TOC__
 
-    if (!requireNamespace("BiocManager", quietly = TRUE))
-    install.packages("BiocManager")
+= Link to Assignment =
+https://github.com/bcb420-2023/Yasamin_NouriJelyani/blob/main/assignment1/a1_notebook.Rmd
 
-     if (!requireNamespace("GEOmetadb", quietly = TRUE))
-         BiocManager::install("GEOmetadb")
-     if(!file.exists('GEOmetadb.sqlite')) GEOmetadb::getSQLiteFile()
+= Purpose =
+To track my progress while completing A1 
+
+= Tasks =
+== 1.1 Finding data ==
+* Lecture 3:
+ * Find Data from the GEOmetaDB R package using SQL query
+ * Chose a breast cancer study
+
+== 1.2 Cleaning and Normalizing data ==
+* Lecture 4:
+ * get rid of low counts to remove potential outliers
+ * 10 is the min number of samples in healthy group (there are 10 healthy samples in the data)
+ * filtering the data removed many of the outliers.
+ * I plotted boxplots which capture statistics of the data before and after normalization
+ * I plotted Density plots for patient and control data separately after normalization
+
+== 1.2 Mapping to HUGO symbols ==
+* Lecture 5:
+ * Can perform hugo mapping using mirbase.db
+
+
+
