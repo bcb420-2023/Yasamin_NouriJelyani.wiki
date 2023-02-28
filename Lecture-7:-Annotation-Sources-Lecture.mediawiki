@@ -117,4 +117,4 @@ How enrichment test works
  * above line: sig pathways
  * look under detailed results: in the term size, set the max value to 200 > what comes up have specific functions
  * 
- * advanced options
+* download results: GEM 
