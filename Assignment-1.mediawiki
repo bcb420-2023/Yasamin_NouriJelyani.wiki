@@ -9,8 +9,40 @@ To track my progress while completing A1
 = Tasks =
 == 1.1 Finding data ==
 * Lecture 3:
- * Find Data from the GEOmetaDB R package using SQL query
- * Chose a breast cancer study
+ * Used SQL querying to find the data
+ * Making a connection to the DB:
+  con <- dbConnect(SQLite(), demo_sqlfile)
+
+  Query of the database:
+   ```{r eval=FALSE}
+     sql <- paste("SELECT DISTINCT gse.title,gse.gse, gpl.title,",
+         " gse.submission_date,",
+             " gse.supplementary_file", #<<
+             "FROM",
+             "  gse JOIN gse_gpl ON gse_gpl.gse=gse.gse",
+             "  JOIN gpl ON gse_gpl.gpl=gpl.gpl",
+             "WHERE",
+             "  gse.submission_date > '2017-01-01' AND",
+             "  gse.title LIKE '%ovarian%' AND", 
+             "  gpl.organism LIKE '%Homo sapiens%' AND",
+             "  gpl.technology LIKE '%high-throughput sequencing%' ",
+             "  ORDER BY gse.submission_date DESC",sep=" ")
+ rs <- dbGetQuery(con,sql)
+ counts_files <- rs$supplementary_file[grep(rs$supplementary_file,
+                              pattern = "count|cnt",ignore.case = TRUE)]
+ series_of_interest <- rs$gse[grep(rs$supplementary_file,
+                              pattern = "count|cnt",ignore.case = TRUE)]
+ shortened_filenames <- unlist(lapply(counts_files,
+              FUN = function(x){x <- unlist(strsplit(x,";")) ;
+              x <- x[grep(x,pattern= "count|cnt",ignore.case = TRUE)];
+                tail(unlist(strsplit(x,"/")),n=1)}))
+ shortened_filenames[1:10]
+ rs <- dbGetQuery(con,sql)
+ knitr::kable(rs, format = "html")
+
+Finally, I disconnected from the DB:
+ dbDisconnect(con)
+
 
 == 1.2 Cleaning and Normalizing data ==
 * Lecture 4:
