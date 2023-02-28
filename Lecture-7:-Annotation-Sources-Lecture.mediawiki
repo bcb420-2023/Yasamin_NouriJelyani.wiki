@@ -70,3 +70,51 @@ patient and cell type
 * How many genes are up/down regulated
 * positive log FC: up regulated, sig with pValue
 * pathway might have all genes going up, so look at up and down seperately to get a diff list of genes
+* Lists create for analysis: (3 files)
+ * Get genes that are up regulated/down that are significant based on p-value threshold of ex 0.05 (slide 15)
+ * write the up/down reg genes in txt file
+ * create a rank file: store all genes from top to bottom if sig/not Gene name, rank (up/down) and significance
+  * -log(P-valie) times sign of fold change: higher value the smaller the p-value: up: positive, down: neg (not thresholded it)
+* Thresholded list (are they pathways that are rich in my list using fischer test)reasons: 
+ * the entire list is too many genes (10k) too many to do pathway analysis
+ * look at cell of interest (ex specific genes like CA125)
+ * these with strongest signals
+ * use tools like g:profiler 
+ * no set value but usually p-value 0.05
+ * can use websites to find pathways
+ * 
+* non-threshold list
+ * genes that aren't defined by threshold with a list of strong and weak signals
+
+* Gene list enrichement analysis
+ * start with list of genes: ca125 up/down reg lists
+ * gene set/pathway not necessary always: good bcuz you know where it is from if you can input it
+ * look for over rep gene in paths/processes - associate p-value with pathway so you can see how strongly associated is the pathway and your set of genes.
+* what we have so far: 
+ * we have disease and control expression matrix
+ * scored the list given p-value, genes that are up and down reg
+ * thresholding step using p-value
+
+How enrichment test works 
+* RNAseq expression, and upreg genes: background set: all genes that we discovered if a gene is in pathway not in background, we don't worry about it
+* add gene set DB with functions 
+* how many of up-reg genes fall in that path
+* ex path with 10 genes and 8 are in upreg
+* fisher exact test: background pop: genes that we had selected for, black: genes of interested
+* how many  of genes do I pull out
+* combos that we pull out, 
+* what is chances most of gene set is in upregulated set? gene set is upregulated in our set
+* gene set analysis tools (ex david, gprofiler, ...) gene sets used: GO (dataset that is regularly updated)
+* we will use g-profiler web surfer, and rpackage: gets annotations from ensemble
+ * CA125 upregulated genes (+ log fold and p-value < 0.05) paste to query
+ * runs fischer exact -> Benj Hof FPR,
+ *  all results, 
+ * data sourcese, clear all, Go biological process in GO, no electronic annot, reactome, wikipathways, 
+ * run query -> runs enrichment analysis
+ * at bottom of page: some gene names mapped to multiple ens ids > select the ensemple ID with most GO ... button
+ * rerun query
+ * orange: GO bio process, blue: reactome, green: pathways
+ * above line: sig pathways
+ * look under detailed results: in the term size, set the max value to 200 > what comes up have specific functions
+ * 
+ * advanced options
