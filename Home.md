@@ -14,3 +14,4 @@ You can also contact me by clicking this link: <a href = "mailto: yasamin.nourij
 * <a href = "https://github.com/bcb420-2023/Yasamin_NouriJelyani/wiki/R-Review">R-Review</a>: A Review of R concepts
 * <a href = "https://github.com/bcb420-2023/Yasamin_NouriJelyani/wiki/Assignment-1">Assignment 1</a>
 * <a href = "https://github.com/bcb420-2023/Yasamin_NouriJelyani/wiki/Lecture-7:-Annotation-Sources-Lecture">Week7 Lectures</a>
+* <a href = "https://github.com/bcb420-2023/Yasamin_NouriJelyani/wiki/Lecture-7:-Annotation-Sources-Lecture">G:profiler HW</a>
