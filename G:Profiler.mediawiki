@@ -1,14 +1,22 @@
- 
-What is the top term returned in each data source?
- * regulation of leukocyte proliferation
+ Geneset enrichment analysis:
 
-How many genes are in each of the above genesets returned? (hint, in the Detailed results tab of g:profiler results if you click on the arrows next to the stats heading you will be able to see the number of genes in a term, number of genes in your query and number of genes in your query that are also in your term)
- * 190 and 414
-How many genes from our query are found in the above genesets?
- * 
+What is the top term returned in each data source? (scroll down, and pick the top result of the 3 data sources)
+ * GO: immune system process
+ * Reactome: Immune System
+ * wiki pathways: Allograft rejection
+
+How many genes are in each of the above genesets (Terms) returned? (hint, in the Detailed results tab of g:profiler results if you click on the arrows next to the stats heading you will be able to see the number of genes in a term, number of genes in your query and number of genes in your query that are also in your term)
+ * GO: 2014
+ * Reactome: 2041
+ * wiki pathways: 88
+How many genes from our query are found in the above genesets = pathway = term? 
+ * T n Q
+ * GO: 255
+ * Reactome: 220
+ * wiki pathways: 32
 Change g:profiler settings so that you limit the size of the returned genesets. Make sure the returned genesets are between 5 and 200 genes in size. Did that change the results?
-* Yes
+* Yes, the results became more specific pathways. When it was immune process at first, not it is a more specific path
 Which of the 4 ovarian cancer expression subtypes do you think this list represents?
-* 
+* immunoreactive
 Bonus: The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with it g:profiler?
-* 
+* not annotated to anything
