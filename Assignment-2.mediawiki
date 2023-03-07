@@ -1,1 +1,78 @@
-* notes
+__TOC__
+
+= Link to Assignment =
+https://github.com/bcb420-2023/Yasamin_NouriJelyani/blob/main/assignment1/a1_notebook.Rmd
+
+= Purpose =
+To track my progress while completing A1 
+
+= Tasks =
+== 1.1 Finding data ==
+* Lecture 3:
+ * Used SQL querying to find the data
+ * Making a connection to the DB:
+  con <- dbConnect(SQLite(), demo_sqlfile)
+
+  Query of the database:
+   ```{r eval=FALSE}
+     sql <- paste("SELECT DISTINCT gse.title,gse.gse, gpl.title,",
+         " gse.submission_date,",
+             " gse.supplementary_file", #<<
+             "FROM",
+             "  gse JOIN gse_gpl ON gse_gpl.gse=gse.gse",
+             "  JOIN gpl ON gse_gpl.gpl=gpl.gpl",
+             "WHERE",
+             "  gse.submission_date > '2017-01-01' AND",
+             "  gse.title LIKE '%ovarian%' AND", 
+             "  gpl.organism LIKE '%Homo sapiens%' AND",
+             "  gpl.technology LIKE '%high-throughput sequencing%' ",
+             "  ORDER BY gse.submission_date DESC",sep=" ")
+ rs <- dbGetQuery(con,sql)
+ counts_files <- rs$supplementary_file[grep(rs$supplementary_file,
+                              pattern = "count|cnt",ignore.case = TRUE)]
+ series_of_interest <- rs$gse[grep(rs$supplementary_file,
+                              pattern = "count|cnt",ignore.case = TRUE)]
+ shortened_filenames <- unlist(lapply(counts_files,
+              FUN = function(x){x <- unlist(strsplit(x,";")) ;
+              x <- x[grep(x,pattern= "count|cnt",ignore.case = TRUE)];
+                tail(unlist(strsplit(x,"/")),n=1)}))
+ shortened_filenames[1:10]
+ rs <- dbGetQuery(con,sql)
+ knitr::kable(rs, format = "html")
+
+Finally, I disconnected from the DB:
+ dbDisconnect(con)
+
+
+== 1.2 Cleaning and Normalizing data ==
+* Lecture 4:
+ * get rid of low counts to remove potential outliers
+ * 10 is the min number of samples in healthy group (there are 10 healthy samples in the data)
+ * filtering the data removed many of the outliers.
+ * I plotted boxplots which capture statistics of the data before and after normalization
+ * I plotted Density plots for patient and control data separately after normalization
+
+== 1.2 Mapping to HUGO symbols ==
+* Lecture 5:
+ * Can perform hugo mapping using mirbase.db
+
+
+
+== Details ==
+* There are 3 sample KO and 3 WT 
+* Performed on mice
+* DDX39B > works on repairing damaged DNA
+* Without DDX39B 
+ * ovarian cancer cells 
+ * cells is more effected by chemotherapeutic > so depleting DDX can increase effect of chemo
+* High DDX39B 
+ * patient does not get much of the effect from chemo
+
+* Experiment conditions:
+ * HeLa cells 
+   * KO of DDX
+   * WT
+ * check response to chemo
+
+* transcriptome profiles following the loss of DDX39B
+ * genes regulated by DDX39B deficiency
