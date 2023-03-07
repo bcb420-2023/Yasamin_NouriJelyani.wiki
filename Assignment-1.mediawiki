@@ -58,3 +58,21 @@ Finally, I disconnected from the DB:
 
 
 
+== Details ==
+* There are 3 sample KO and 3 WT 
+* Performed on mice
+* DDX39B > works on repairing damaged DNA
+* Without DDX39B 
+ * ovarian cancer cells 
+ * cells is more effected by chemotherapeutic > so depleting DDX can increase effect of chemo
+* High DDX39B 
+ * patient does not get much of the effect from chemo
+
+* Experiment conditions:
+ * HeLa cells 
+   * KO of DDX
+   * WT
+ * check response to chemo
+
+* transcriptome profiles following the loss of DDX39B
+ * genes regulated by DDX39B deficiency
