@@ -58,7 +58,8 @@ Finally, I disconnected from the DB:
      ensembl <- useMart(biomart="ensembl", dataset="hsapiens_gene_ensembl")
 
 
-
+== Creating heat maps for data ==
+ * Following lecture 6 to perform expression data analysis
 
 == Details ==
 * There are 3 sample KO and 3 WT 
