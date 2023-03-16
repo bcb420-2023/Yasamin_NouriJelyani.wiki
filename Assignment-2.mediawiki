@@ -4,7 +4,7 @@ __TOC__
 https://github.com/bcb420-2023/Yasamin_NouriJelyani/blob/main/assignment1/a1_notebook.Rmd
 
 = Purpose =
-To track my progress while completing A1 
+To track my progress while completing A2 using lectures 6 and 7
 
 = Tasks =
 == 1.1 Finding and Using ENS data ==
