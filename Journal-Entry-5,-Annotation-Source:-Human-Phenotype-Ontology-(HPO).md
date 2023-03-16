@@ -1,0 +1,15 @@
+* What sort of data is it? What sort of information does it offer us?
+  * [GO](http://geneontology.org/) is standardized curated ontology that annotates genes across many species. GO is divided into three main section, biological process, molecular function and cellular component. Each branch describes a different set of annotations. Biological process contains pathways and processes, molecular function outlines functional characteristics like enzymatic activity or RNA binding, and cellular component details the location with in the cell that the gene is found.
+* When and where was is published?
+  * Originally published in 2000 [Gene ontology: tool for the unification of biology. The Gene Ontology Consortium.](https://www.ncbi.nlm.nih.gov/pubmed/10802651) with countless updates over the years. The latest, [The Gene Ontology Resource: 20 years and still GOing strong.](https://www.ncbi.nlm.nih.gov/pubmed/30395331), published last year.
+* Is this annotation set updated regularly or is it a static source?
+  * Yes. GO is updated regularly. They release monthly updates to their ontology and annotation files.
+* Where can I find this data?
+  * The data (both the ontology definition and the annotations) can be downloaded directly from their [website](http://geneontology.org/docs/downloads/) but are also available through zenodo as DOIs.
+* How is the data formatted and released? Does it exist in some sort of standard file format?
+  * Ontology files are available in OBO or OWL format. OBO is human readable file where as OWL is xml representation of the ontology graph.
+Annotation files are available in GAF (Go annotation file) which is a flat file defined by GO or in a GPAD which is also flat file defined by GO but is designed to be more normalized.
+GO annotations are also available through many of the popular gene/protein search engines like ensembl, ncbi or uniprot. All annotations come from GO. The annotations found for each species in GO are often supplied by the primary data source for the given species (For example MGI for mouse, and HGNC for human...)
+What identifiers are associated with these annotations?
+Depends on the annotation source. The Primary database choose the primary GO identifier but often recognized official symbol and ids are used. (For example HGNC symbol and ID for human)
+If you get your GO annotations from a different source (for ensembl for example) they will be mapped to the primary identifier of that data source (ensembl gene ids for example.)
