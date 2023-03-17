@@ -79,3 +79,6 @@ Finally, I disconnected from the DB:
 
 * transcriptome profiles following the loss of DDX39B
  * genes regulated by DDX39B deficiency
+
+== Notes about the paper ==
+* The paper mentions that the BRCA2 genes are significantly downregulated in DDX KO cells. I will test that similar to how MUC gene was tested in lecture.
