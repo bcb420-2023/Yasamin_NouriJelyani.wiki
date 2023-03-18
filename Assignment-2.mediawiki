@@ -82,3 +82,24 @@ Finally, I disconnected from the DB:
 
 == Notes about the paper ==
 * The paper mentions that the BRCA2 genes are significantly downregulated in DDX KO cells. I will test that similar to how MUC gene was tested in lecture.
+
+=== G:profiler for ORA analysis ===
+
+1. Pasted content from upregulated_genes.txt to the G:profiler list of genes box.   
+
+2. Under advanced options, I ensured to set the sigificance threshold to BH which is 
+what I used for correcting for multiple hypothesis testing.   
+
+3. I chose all my results and not only the significant results
+
+4. Under data sources for my initial pathway analysis, I chose pathways associated with GO by choosing the GO biological process, and No electronic GO annotations (to ensure get the best annotation results). I also chose Reactome and WikiPathways for my pathway database. 
+
+5. Then, I run query to run enrichment analysis.
+
+6. I then Select the Ensembl ID with the most GO annotations, and rerun the query
+
+7. Above the threshold line is considered very significant after collection and we can see the pathways. 
+
+8. Under detailed results tab, shorten the term size from 1 to 200
+
+9- Download GEM file
