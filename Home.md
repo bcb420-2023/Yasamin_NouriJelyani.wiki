@@ -5,6 +5,7 @@ You can also contact me by clicking this link: <a href = "mailto: yasamin.nourij
 
 
 <b>Journal Pages:</b>
+
 * <a href = "https://github.com/bcb420-2023/Yasamin_NouriJelyani/wiki/Journal-Introduction">Journal Introduction</a>: A description of what should go into my journal.
 * <a href = "https://github.com/bcb420-2023/Yasamin_NouriJelyani/wiki/Journal-Template">Journal Template </a>: a template for journals: The page does not work 
 * <a href = "https://github.com/bcb420-2023/Yasamin_NouriJelyani/wiki/Course-Prep">Course-Prep</a>: Tracking the Studying of prep material
@@ -12,8 +13,17 @@ You can also contact me by clicking this link: <a href = "mailto: yasamin.nourij
 * <a href = "https://github.com/bcb420-2023/Yasamin_NouriJelyani/wiki/Insights!">Insights!</a>: Important thoughts to remember.
 * <a href = "https://github.com/bcb420-2023/Yasamin_NouriJelyani/wiki/Plagiarism-Journal">Plagiarism-Journal</a>: A journal for notes on plagiarism guidelines
 * <a href = "https://github.com/bcb420-2023/Yasamin_NouriJelyani/wiki/R-Review">R-Review</a>: A Review of R concepts
-* <a href = "https://github.com/bcb420-2023/Yasamin_NouriJelyani/wiki/Assignment-1">Assignment 1</a>
+
+<b>Lectures</b>
 * <a href = "https://github.com/bcb420-2023/Yasamin_NouriJelyani/wiki/Lecture-7:-Annotation-Sources-Lecture">Week7 Lectures</a>
-* <a href = "https://github.com/bcb420-2023/Yasamin_NouriJelyani/wiki/G:Profiler">G:profiler HW</a>
+
+<b>Assignments</b>
+
+* <a href = "https://github.com/bcb420-2023/Yasamin_NouriJelyani/wiki/Assignment-1">Assignment 1</a>
 * <a href = "https://github.com/bcb420-2023/Yasamin_NouriJelyani/wiki/Assignment-2">Assignment 2</a>
+* <a href = "https://github.com/bcb420-2023/Yasamin_NouriJelyani/wiki/Assignment-3">Assignment 3</a>
+
+<b>Homeworks</b>
+* <a href = "https://github.com/bcb420-2023/Yasamin_NouriJelyani/wiki/G:Profiler">G:profiler HW</a>
+* https://github.com/bcb420-2023/Yasamin_NouriJelyani/wiki/GSEA-Homework
 
