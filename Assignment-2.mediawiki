@@ -1,13 +1,12 @@
 __TOC__
 
 = Link to Assignment =
-https://github.com/bcb420-2023/Yasamin_NouriJelyani/blob/main/assignment1/a1_notebook.Rmd
-
+https://github.com/bcb420-2023/Yasamin_NouriJelyani/blob/main/assignment2/A2_YasaminNouriJelyani.Rmd
 = Purpose =
-To track my progress while completing A2 using lectures 6 and 7
+To track my progress while completing Assignment 2
 
 = Tasks =
-== 1.1 Finding and Using ENS data ==
+== Redo A1: Finding and Using ENS data ==
 * Lecture 3:
  * Used SQL querying to find the data
  * Making a connection to the DB:
@@ -44,7 +43,7 @@ Finally, I disconnected from the DB:
  dbDisconnect(con)
 
 
-== 1.2 Cleaning and Normalizing data ==
+== Redo A1: Cleaning and Normalizing data ==
 * Lecture 4:
  * get rid of low counts to remove potential outliers
  * 10 is the min number of samples in healthy group (there are 10 healthy samples in the data)
@@ -52,39 +51,17 @@ Finally, I disconnected from the DB:
  * I plotted boxplots which capture statistics of the data before and after normalization
  * I plotted Density plots for patient and control data separately after normalization
 
-== 1.2 Mapping to HUGO symbols ==
+== Redo A1: Mapping to HUGO symbols ==
 * Lecture 5:
  * Can perform hugo mapping using different command: 
      ensembl <- useMart(biomart="ensembl", dataset="hsapiens_gene_ensembl")
 
 
-== Creating heat maps for data ==
- * Following lecture 6 to perform expression data analysis
+== A2: Creating heat maps for data ==
+ * Following lecture 6 to perform expression data analysis.
 
-== Details ==
-* There are 3 sample KO and 3 WT 
-* Performed on mice
-* DDX39B > works on repairing damaged DNA
-* Without DDX39B 
- * ovarian cancer cells 
- * cells is more effected by chemotherapeutic > so depleting DDX can increase effect of chemo
-* High DDX39B 
- * patient does not get much of the effect from chemo
-
-* Experiment conditions:
- * HeLa cells 
-   * KO of DDX
-   * WT
- * check response to chemo
-
-* transcriptome profiles following the loss of DDX39B
- * genes regulated by DDX39B deficiency
-
-== Notes about the paper ==
-* The paper mentions that the BRCA2 genes are significantly downregulated in DDX KO cells. I will test that similar to how MUC gene was tested in lecture.
-
-=== G:profiler for ORA analysis ===
-
+== A2: ORA analysis ==
+ * Use G:profiler, referencing G:profiler Homework
 1. Pasted content from upregulated_genes.txt to the G:profiler list of genes box.   
 
 2. Under advanced options, I ensured to set the sigificance threshold to BH which is 
@@ -103,3 +80,25 @@ what I used for correcting for multiple hypothesis testing.
 8. Under detailed results tab, shorten the term size from 1 to 200
 
 9- Download GEM file
+
+== Notes about the paper ==
+* There are 3 sample KO and 3 WT 
+* Performed on mice
+* DDX39B > works on repairing damaged DNA
+* Without DDX39B 
+ * ovarian cancer cells 
+ * cells is more effected by chemotherapeutic > so depleting DDX can increase effect of chemo
+* High DDX39B 
+ * patient does not get much of the effect from chemo
+
+* Experiment conditions:
+ * HeLa cells 
+   * KO of DDX
+   * WT
+ * check response to chemo
+
+* transcriptome profiles following the loss of DDX39B
+ * genes regulated by DDX39B deficiency
+
+* The paper mentions that the BRCA2 genes are significantly downregulated in DDX KO cells. I will test that similar to how MUC gene was tested in lecture.
+
