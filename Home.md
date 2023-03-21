@@ -15,5 +15,5 @@ You can also contact me by clicking this link: <a href = "mailto: yasamin.nourij
 * <a href = "https://github.com/bcb420-2023/Yasamin_NouriJelyani/wiki/Assignment-1">Assignment 1</a>
 * <a href = "https://github.com/bcb420-2023/Yasamin_NouriJelyani/wiki/Lecture-7:-Annotation-Sources-Lecture">Week7 Lectures</a>
 * <a href = "https://github.com/bcb420-2023/Yasamin_NouriJelyani/wiki/G:Profiler">G:profiler HW</a>
-* <a href = "https://github.com/bcb420-2023/Yasamin_NouriJelyani/tree/main/assignment2">Assignment 2</a>
+* <a href = "https://github.com/bcb420-2023/Yasamin_NouriJelyani/wiki/Assignment-2">Assignment 2</a>
 
