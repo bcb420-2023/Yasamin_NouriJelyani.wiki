@@ -25,5 +25,5 @@ You can also contact me by clicking this link: <a href = "mailto: yasamin.nourij
 
 <b>Homeworks</b>
 * <a href = "https://github.com/bcb420-2023/Yasamin_NouriJelyani/wiki/G:Profiler">G:profiler HW</a>
-* https://github.com/bcb420-2023/Yasamin_NouriJelyani/wiki/GSEA-Homework
+* <a href = "https://github.com/bcb420-2023/Yasamin_NouriJelyani/wiki/GSEA-Homework">GSEA HW</a>
 
