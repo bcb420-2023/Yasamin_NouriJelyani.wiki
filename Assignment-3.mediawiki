@@ -7,3 +7,6 @@ To track my progress while completing Assignment 3
 
 = Tasks =
 == Overview of A1 and A2 ==
+== Notes ==
+Nodes: Pathways/genesets
+Nodes connected by the number of genes that they have in common
