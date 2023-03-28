@@ -7,6 +7,59 @@ To track my progress while completing Assignment 3
 
 = Tasks =
 == Overview of A1 and A2 ==
+
+
+== GSEA ==
+* First, I downloaded bader lab data it has the Reactome, Go, wikipathways, database gene sets which it pull reularly. So I will use these as me genesets
+
+from https://download.baderlab.org/EM_Genesets/current_release/Human/ under symbols because I have data with symbols.
+```
+> wget https://download.baderlab.org/EM_Genesets/current_release/Human/symbol/Human_GOBP_AllPathways_no_GO_iea_March_02_2023_symbol.gmt
+```
+
+I also converted my qlf_output_hits_withgn.txt file to qlf_output_hits_withgn.rnk
+```
+> mv qlf_output_hits_withgn.txt qlf_output_hits_withgn.rnk
+```
+In load data, I loaded the two data sets.
+
+I then clicked RunGSEApre-ranked to run on my ranked data because I have ranked data
+
+In the gene set database I put the .gmt file
+
+ranked list will choose the ranks
+
+number of perm = 1000
+
+collapse/remap = No_collapse
+
+Basic fields:
+
+Make the analysis name a good name for analysis.
+Max size = 200
+min size = 15 
+(I will check the pathways from my gmt file, and if there are 15-200 genes from my rnk file in it, I will keep) there are 5071 of them (by clicking the + on bottom left corner when I click run of the 19000 GMT gene sets that match my .rnk file)
+
+choose location for where the results will go
+
+In advance field, you can choose the number top sets that are given
+
+
+<img width="346" alt="image" src="https://user-images.githubusercontent.com/84460616/228368044-2269ae5a-0de0-4bd4-bcdf-b3dc09ecfc55.png">
+
+can click on plus to see how the data worked - > same html page is index.html in the directory you chose to put the data. in C:\Users\yasam/OneDrive/Desktop/bcb420/Yasamin_NouriJelyani/assignment3/data
+
+
+== Cytoscape ==
+
+* First, I downloaded the EnrichmentMap Pipeline Collection.
+* I then went to apps and selected Enrichment map
+* I went to the folder directory for GSEA results
+* I have a lot of significant genes, so I made the FDR q-value cut-off 5e-08 to make the map more clean
+
+<img width="710" alt="image" src="https://user-images.githubusercontent.com/84460616/228376066-a2972040-e68a-4423-b9c0-9f9a575c47f9.png">
+
+
 == Notes ==
 Nodes: Pathways/genesets
 Nodes connected by the number of genes that they have in common
