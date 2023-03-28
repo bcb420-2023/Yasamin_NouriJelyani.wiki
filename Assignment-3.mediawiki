@@ -59,7 +59,7 @@ can click on plus to see how the data worked - > same html page is index.html in
 
 <img width="710" alt="image" src="https://user-images.githubusercontent.com/84460616/228376066-a2972040-e68a-4423-b9c0-9f9a575c47f9.png">
 
-
+click on the + on the top right corner to chenge FDR values
 == Notes ==
 Nodes: Pathways/genesets
 Nodes connected by the number of genes that they have in common
