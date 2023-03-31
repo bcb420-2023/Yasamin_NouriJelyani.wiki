@@ -15,6 +15,7 @@ You can also contact me by clicking this link: <a href = "mailto: yasamin.nourij
 
 <b>Lectures</b>
 * <a href = "https://github.com/bcb420-2023/Yasamin_NouriJelyani/wiki/Lecture-7:-Annotation-Sources-Lecture">Week7 Lectures</a>
+* <a href = "https://github.com/bcb420-2023/Yasamin_NouriJelyani/wiki/Lecture-7:-Annotation-Sources-Lecture">Annotation sources lecture</a>
 
 <b>Assignments</b>
 
