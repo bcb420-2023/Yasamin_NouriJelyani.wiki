@@ -3,9 +3,10 @@ I am a Computer Science Major and Bioinformatics Specialist student in my final 
 My email address is yasamin.nourijelyani@mail.utoronto.ca <br>
 You can also contact me by clicking this link: <a href = "mailto: yasamin.nourijelyani@mail.utoronto.ca">Send Email</a>
 
+<b>Technical</b>
+* <a href = "https://github.com/bcb420-2023/Yasamin_NouriJelyani/wiki/GIT">Using Git</a>: Tracking the Studying of prep material
 
 <b>Journal Pages:</b>
-
 * <a href = "https://github.com/bcb420-2023/Yasamin_NouriJelyani/wiki/Journal-Introduction">Journal Introduction</a>: A description of what should go into my journal.
 * <a href = "https://github.com/bcb420-2023/Yasamin_NouriJelyani/wiki/Journal-Template">Journal Template </a>: a template for journals: The page does not work 
 * <a href = "https://github.com/bcb420-2023/Yasamin_NouriJelyani/wiki/Course-Prep">Course-Prep</a>: Tracking the Studying of prep material
