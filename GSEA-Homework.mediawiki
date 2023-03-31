@@ -49,10 +49,10 @@ In advance field, you can choose the number top sets that are given
 
 <img width="346" alt="image" src="https://user-images.githubusercontent.com/84460616/228368044-2269ae5a-0de0-4bd4-bcdf-b3dc09ecfc55.png">
 
-can click on plus to see how the data worked - > same html page is index.html in the directory you chose to put the data. in C:\Users\yasam\gsea_home\output\mar28
+can click on plus to see how the data worked - > same html page is index.html in the directory you chose to put the data. in C:\Users\yasam\gsea_home\output\mar30
 
 First is Na+ (meso), second is NA- (imm) 
-- enrichment results in html
+- enrichment results in index.html
 Explanation of Parameters:
 
 Rank file: This is the ranked list comparing the mesenchymal and immunoreactive ovarian cancer subtypes.
@@ -68,20 +68,5 @@ Top gene set for Immunoreactive subtype:
 
 The top gene set returned for the immunoreactive subtype is "IMMUNE RESPONSE-ACTIVATING CELL SURFACE RECEPTOR SIGNALING PATHWAY" with an ES of -0.68, a NES of -2.38, an FDR of 0.001, and a nominal p-value of 0.003.
 
-Gene set details:
 
-COLLAGEN-FORMING TRIMERIC GLOBULAR DOMAIN:
-P-value: 0.005
-ES: 0.61
-NES: 2.16
-FDR: 0.001
-Leading edge genes: 29
-Top gene: COL5A1
-IMMUNE RESPONSE-ACTIVATING CELL SURFACE RECEPTOR SIGNALING PATHWAY:
-P-value: 0.003
-ES: -0.68
-NES: -2.38
-FDR: 0.001
-Leading edge genes: 61
-Top gene: LYN
 In conclusion, the GSEA preranked analysis performed using the given parameters showed that the top gene set for the mesenchymal subtype is related to collagen formation, while the top gene set for the immunoreactive subtype is related to immune response-activating cell surface receptor signaling pathway. Both gene sets have statistically significant enrichment, as reflected by their low p-values and FDRs.
