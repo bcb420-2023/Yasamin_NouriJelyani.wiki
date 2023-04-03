@@ -63,6 +63,12 @@ click on the + on the top right corner to chenge FDR values
 
 ===  Pub ready figure ===
 to get publication ready figure, you need to click on enrichment map, publication ready figure. Then, click on Apps, Auto Annotate, and it will cluster the node groups.
+=== Collapse your network to a theme network ===
+Right-click on the selected nodes and choose "Group" from the context menu.
+In the Group panel, give your new group a name and select "Create Group" to create the group.
+Your group will now be represented as a single node in your network. To see the nodes within the group, click the "+" sign next to the group node.
+To further simplify your network, you can collapse additional groups into theme nodes.
+
 == Notes ==
 Nodes: Pathways/genesets
 Nodes connected by the number of genes that they have in common
