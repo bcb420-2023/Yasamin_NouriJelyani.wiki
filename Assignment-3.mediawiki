@@ -63,6 +63,9 @@ click on the + on the top right corner to chenge FDR values
 
 ===  Pub ready figure ===
 to get publication ready figure, you need to click on enrichment map, publication ready figure. Then, click on Apps, Auto Annotate, and it will cluster the node groups.
+
+* To select nodes, go to AutoAnnotate, select the group you want to move, click on node and move it
+* 
 === Collapse your network to a theme network ===
 Right-click on the selected nodes and choose "Group" from the context menu.
 In the Group panel, give your new group a name and select "Create Group" to create the group.
