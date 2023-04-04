@@ -75,3 +75,7 @@ To further simplify your network, you can collapse additional groups into theme 
 == Notes ==
 Nodes: Pathways/genesets
 Nodes connected by the number of genes that they have in common
+
+== Compiling Docker files ==
+* For windows, use 
+    docker run --rm -it -v ${pwd}:/home/rstudio/projects --user rstudio risserlin/bcb420-base-image /usr/local/bin/R -e "rmarkdown::render('/home/rstudio/projects/A2_YasaminNouriJelyani.Rmd',output_file='/home/rstudio/projects/A2_YasaminNouriJelyani.html')” 
