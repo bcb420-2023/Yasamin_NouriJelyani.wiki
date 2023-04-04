@@ -78,4 +78,4 @@ Nodes connected by the number of genes that they have in common
 
 == Compiling Docker files ==
 * For windows, use 
-    docker run --rm -it -v ${pwd}:/home/rstudio/projects --user rstudio risserlin/bcb420-base-image /usr/local/bin/R -e "rmarkdown::render('/home/rstudio/projects/A2_YasaminNouriJelyani.Rmd',output_file='/home/rstudio/projects/A2_YasaminNouriJelyani.html')” 
+docker run --rm -it -v ${pwd}:/home/rstudio/projects --user rstudio risserlin/bcb420-base-image /usr/local/bin/R -e "rmarkdown::render('/home/rstudio/projects/Onedrive/Desktop/BCB420/Yasamin_Nourijelyani/assignment3/A3_YasaminNouriJelyani.Rmd',output_file='/home/rstudio/projects/Onedrive/Desktop/BCB420/Yasamin_Nourijelyani/assignment3/A3_YasaminNouriJelyani.html')”
